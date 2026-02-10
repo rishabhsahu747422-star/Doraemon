@@ -1,0 +1,88 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'helvetica neue';
+}
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+
+body{
+    
+    background: linear-gradient(to top left,black,rgb(55, 53, 53) );
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    font-family: "Allan", serif;
+
+    .box{
+        height: 40%;
+        width: 20%;
+    }
+    .card{
+        height: 40%;
+        width: 20%;
+        display: flex;
+        flex-direction: column;
+        background:linear-gradient(to top right,blue,violet);
+        padding: 1rem;
+        border-radius: 23px;
+        transform-style: preserve-3d;
+        transition: 0.9s;
+        duration:0.9s;
+    }
+
+    h2{
+        color: white;
+        font-size: 2rem;
+        font-weight: 900;
+        transition: 0.9s;
+
+    }
+
+    p{
+        color: white;
+        font-weight: 700;
+        font-size: 1rem;
+    }
+    img{
+        height: 60%;
+        width: 100%;
+        object-fit: contain;
+
+    }
+
+    button{
+        margin-top: 1rem;
+        outline: none;
+        border: none;
+        font-size: 1.2rem;
+        padding: 5px 10px;
+        border-radius: 23px;    
+        background-color: transparent;
+        color: white;
+        border:1px solid rgb(49, 37, 137);
+    }
+
+    .card:hover{
+        transform: rotateX(70deg) rotateY(-15deg);
+        h2{
+            transform: translateZ(115px) rotateX(-90deg);
+            font-size: 3rem;
+        }
+        p{
+            transform: translateZ(85px) rotateX(-90deg);
+            font-size: 1rem;
+        }
+        img{
+            transform: translateZ(115px) rotateX(-85deg);
+        }
+        button{
+            transform: translateZ(50px) rotateX(-85deg);
+        }
+    }
+}
